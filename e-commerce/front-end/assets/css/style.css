@@ -1,0 +1,103 @@
+/* ===== ShopDemo – custom styles ===== */
+
+/* Hero / Jumbotron on homepage */
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border-radius: .75rem;
+    padding: 3rem 2rem;
+    margin-bottom: 2rem;
+}
+.hero-section h1 { font-weight: 700; }
+
+/* Product cards */
+.product-card {
+    transition: transform .2s, box-shadow .2s;
+    border: none;
+    border-radius: .75rem;
+    overflow: hidden;
+}
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+}
+.product-card .card-img-top {
+    height: 220px;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+.product-card:hover .card-img-top {
+    transform: scale(1.15);
+}
+
+/* Product detail page image zoom */
+.product-detail-img {
+    overflow: hidden;
+    border-radius: .75rem;
+}
+.product-detail-img img {
+    transition: transform .4s ease;
+    width: 100%;
+    display: block;
+}
+.product-detail-img:hover img {
+    transform: scale(1.2);
+}
+
+/* New Arrivals cards */
+.product-card.border-success {
+    border-width: 2px !important;
+}
+.product-card.border-success:hover {
+    box-shadow: 0 .5rem 1.5rem rgba(25, 135, 84, .25);
+}
+
+/* Badge price */
+.price-tag {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #198754;
+}
+
+/* Cart table tweaks */
+.cart-table img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: .375rem;
+}
+.cart-table .qty-input {
+    width: 70px;
+}
+
+/* Auth forms */
+.auth-card {
+    max-width: 460px;
+    margin: 2rem auto;
+}
+
+/* Footer */
+footer {
+    font-size: .9rem;
+}
+
+/* Toast / alert animation */
+.alert-dismissible {
+    animation: slideDown .3s ease;
+}
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Low-stock badge */
+.badge-low-stock {
+    font-size: .7rem;
+}
+
+/* Order status badges */
+.status-pending    { background-color: #ffc107; }
+.status-processing { background-color: #0d6efd; }
+.status-shipped    { background-color: #6f42c1; }
+.status-delivered  { background-color: #198754; }
+.status-cancelled  { background-color: #dc3545; }
